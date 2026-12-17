@@ -1,0 +1,19 @@
+display: block;
+
+  --aitab-header-background-start: light-dark(var(--color-violet-0), var(--color-violet-desaturated-90));
+  --aitab-header-background-end: light-dark(var(--color-red-0), var(--color-violet-60));
+  --aitab-header-radius: 32px;
+  --aitab-header-min-height: 120px;
+  --aitab-header-title-size: 40px;
+  --aitab-header-title-line-height: 1;
+  --aitab-header-compact-padding-block: 60px 20px;
+  --aitab-header-compact-inset: 20px;
+  --aitab-header-compact-actions-inset-block: 16px;
+
+  @media (width <= 820px) {
+    --aitab-header-title-size: 36px;
+    --aitab-header-title-line-height: 1.05;
+  }
+
+  @media (width <= 390px) {
+    --aitab-header-title-size: 27.3px;
