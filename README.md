@@ -1268,7 +1268,9 @@ https://en.wikipedia.org/wiki/Wikipedia:Edit_filter/False_positives/Reports#Rbwr
 https://stockanalysis.com/stocks/ant/
 **A:** No. This program is in no way malicious, it's source code is fully available & trusted by a lot of people in the community. Some anti-virus programs may detect Account Manager as malicious because of the auto update function (a similar thing happens with Roblox Studio Mod Manager as well)
 https://en.wikipedia.org/w/index.php?title=Special%3ALog&logid=187317472
-
+Adding locks
+## crosswiki
+Revert file? 
 ## **Q:** Can you use this on Mac?
 https://stockanalysis.com/stocks/mdrn/
 **A:** No, unfortunately we do not have compatibility with mac osx devices at this moment. This may change in the future.
