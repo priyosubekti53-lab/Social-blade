@@ -9,7 +9,7 @@ display: block;
   --aitab-header-compact-padding-block: 60px 20px;
   --aitab-header-compact-inset: 20px;
   --aitab-header-compact-actions-inset-block: 16px;
-
+default: 1
   @media (width <= 820px) {
     --aitab-header-title-size: 36px;
     --aitab-header-title-line-height: 1.05;
